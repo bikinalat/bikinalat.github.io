@@ -1,0 +1,296 @@
+[
+ {
+  "no": 30,
+  "judul": "Solar Part 3",
+  "jenis": "video",
+  "waktu": "2026-12-29T20:00:00+08:00",
+  "sampul": "konten/030.webp",
+  "teks": "Udah pasang sensor, solar tetap hilang? Cek tiga hal:\nangkanya loncat waktu alat miring, nggak tahu mesinnya nyala atau mati, atau datanya hilang waktu nggak ada sinyal.\nPunya alat berat atau genset yang pengin dipantau? Ceritain lewat DM ya.",
+  "video": "konten/030.mp4",
+  "seri": "Solar",
+  "part": 3
+ },
+ {
+  "no": 29,
+  "judul": "Solar Part 2",
+  "jenis": "video",
+  "waktu": "2026-12-29T17:00:00+08:00",
+  "sampul": "konten/029.webp",
+  "teks": "Dua tabung logam, celahnya jadi gudang listrik. Kerendam solar, muatnya banyak. Kosong, muatnya sedikit.\nItu gampangnya cara kerja sensor kapasitif. Simpan dulu 🔖\nTapi alat ini juga bisa gagal. Tebak kenapa? Jawabannya di Part 3.",
+  "video": "konten/029.mp4",
+  "seri": "Solar",
+  "part": 2
+ },
+ {
+  "no": 28,
+  "judul": "Solar Part 1",
+  "jenis": "video",
+  "waktu": "2026-12-29T15:00:00+08:00",
+  "sampul": "konten/028.webp",
+  "teks": "Kerjanya sama, solarnya kok habis lebih cepat? Bisa mesin nyala tapi nganggur, tangki rembes, atau ada yang nyedot.\nKalau catatannya cuma kertas, susah tahu yang mana 🚜 Tag temanmu yang ngurus alat berat.\nPart 2: gimana tangkinya bisa lapor sendiri.",
+  "video": "konten/028.mp4",
+  "seri": "Solar",
+  "part": 1
+ },
+ {
+  "no": 27,
+  "judul": "Nama Diesel",
+  "jenis": "gambar",
+  "waktu": "2026-12-29T12:00:00+08:00",
+  "sampul": "konten/027.webp",
+  "teks": "Diesel yang sering kamu sebut itu nama penemunya, Rudolf Diesel.\nMesinnya pertama kali sukses dites tahun 1897, dan sampai sekarang masih dipakai di truk, genset, sampai alat berat.\nKalau namamu jadi nama mesin, mesin apa? 😄"
+ },
+ {
+  "no": 26,
+  "judul": "Tiga pertanyaan",
+  "jenis": "gambar",
+  "waktu": "2026-12-29T10:00:00+08:00",
+  "sampul": "konten/026.webp",
+  "teks": "Sebelum beli alat pintar, tanyain tiga hal ini ke penjualnya. Kalau jawabannya nggak jelas, mikir dulu.\nSimpan postingan ini biar nggak lupa 🔖"
+ },
+ {
+  "no": 25,
+  "judul": "Webcam pertama",
+  "jenis": "gambar",
+  "waktu": "2026-12-29T08:00:00+08:00",
+  "sampul": "konten/025.webp",
+  "teks": "Tahun 1991, orang-orang lab komputer Cambridge capek jalan ke mesin kopi, eh tekonya kosong. Solusinya?\nPasang kamera ke tekonya. Tahun 1993 kameranya masuk web dan dikenal sebagai webcam pertama di dunia.\nKadang alat keren lahir dari males gerak."
+ },
+ {
+  "no": 24,
+  "judul": "Tambak Part 3",
+  "jenis": "video",
+  "waktu": "2026-12-28T20:00:00+08:00",
+  "sampul": "konten/024.webp",
+  "teks": "Udah pasang sensor, udang tetap mati? Cek tiga hal:\nsensornya berlumut, sensornya cuma di permukaan, atau kincirnya diam-diam rusak. Pernah ngalamin yang mana?\nKalau mau tambakmu ada yang jagain, ceritain lewat DM ya.",
+  "video": "konten/024.mp4",
+  "seri": "Tambak",
+  "part": 3,
+  "bangunan": "tambak"
+ },
+ {
+  "no": 23,
+  "judul": "Tambak Part 2",
+  "jenis": "video",
+  "waktu": "2026-12-28T17:00:00+08:00",
+  "sampul": "konten/023.webp",
+  "teks": "Oksigen itu kayak tukang madamin lampu. Tukangnya banyak, lampunya cepat padam. Tukangnya sedikit, lampunya nyala lebih lama.\nItu gampangnya cara kerja sensor oksigen optik. Simpan dulu 🔖\nTapi alat ini juga bisa gagal. Tebak kenapa? Jawabannya di Part 3.",
+  "video": "konten/023.mp4",
+  "seri": "Tambak",
+  "part": 2,
+  "bangunan": "tambak"
+ },
+ {
+  "no": 22,
+  "judul": "Tambak Part 1",
+  "jenis": "video",
+  "waktu": "2026-12-28T15:00:00+08:00",
+  "sampul": "konten/022.webp",
+  "teks": "Sore sehat, paginya banyak yang mati. Salah satu penyebabnya:\noksigen kolam paling tipis menjelang subuh, pas semua orang masih tidur 🦐 Tag temanmu yang punya tambak.\nPart 2: siapa yang jaga malam-malam?",
+  "video": "konten/022.mp4",
+  "seri": "Tambak",
+  "part": 1,
+  "bangunan": "tambak"
+ },
+ {
+  "no": 21,
+  "judul": "Darah udang",
+  "jenis": "gambar",
+  "waktu": "2026-12-28T12:00:00+08:00",
+  "sampul": "konten/021.webp",
+  "teks": "Darah kita merah karena bawa oksigen pakai besi.\nUdang pakainya tembaga, jadi waktu penuh oksigen warnanya biru, dan waktu oksigennya habis jadi bening. Udah tahu belum? 🦐"
+ },
+ {
+  "no": 20,
+  "judul": "Robot di Mars",
+  "jenis": "gambar",
+  "waktu": "2026-12-28T10:00:00+08:00",
+  "sampul": "konten/020.webp",
+  "teks": "Curiosity kerja di Mars pakai prosesor 200 MHz dan RAM 256 MB. HP kamu jauh lebih kenceng.\nTapi di sana yang penting tahan radiasi dan nggak gampang rusak. Bikin alat juga gitu:\npas sama kebutuhannya, bukan yang paling mahal.\n📷 NASA/JPL-Caltech/MSSS"
+ },
+ {
+  "no": 19,
+  "judul": "Nenek moyang IoT",
+  "jenis": "gambar",
+  "waktu": "2026-12-28T08:00:00+08:00",
+  "sampul": "konten/019.webp",
+  "teks": "Tahun 1982 di Carnegie Mellon, ada mesin minuman yang disambungin ke jaringan komputer kampus.\nJadi sebelum jalan, bisa dicek dulu: masih ada nggak, udah dingin belum. Sering disebut salah satu alat IoT pertama.\n(Foto cuma ilustrasi.)"
+ },
+ {
+  "no": 18,
+  "judul": "Listrik Part 3",
+  "jenis": "video",
+  "waktu": "2026-12-27T20:00:00+08:00",
+  "sampul": "konten/018.webp",
+  "teks": "Dijepit ke dua kabel sekaligus, hasilnya malah nol. Siapa yang pernah kejadian? 😅\nBuat yang punya kos, toko, atau resto dan pengin tahu listriknya habis di mana, ceritain lewat DM ya.",
+  "video": "konten/018.mp4",
+  "seri": "Listrik",
+  "part": 3,
+  "bangunan": "listrik"
+ },
+ {
+  "no": 17,
+  "judul": "Listrik Part 2",
+  "jenis": "video",
+  "waktu": "2026-12-27T18:30:00+08:00",
+  "sampul": "konten/017.webp",
+  "teks": "Listrik itu kereta, sensornya orang di pinggir rel. Keretanya nggak disentuh, tapi anginnya kerasa.\nMakin kencang anginnya, makin besar pemakaiannya. Itu gampangnya cara kerja sensor arus. Simpan dulu 🔖\nTapi alat ini juga bisa gagal. Tebak kenapa? Jawabannya di Part 3.",
+  "video": "konten/017.mp4",
+  "seri": "Listrik",
+  "part": 2,
+  "bangunan": "listrik"
+ },
+ {
+  "no": 16,
+  "judul": "Listrik Part 1",
+  "jenis": "video",
+  "waktu": "2026-12-27T17:00:00+08:00",
+  "sampul": "konten/016.webp",
+  "teks": "Nggak beli barang baru, tapi tagihan listrik naik. Siapa malingnya?\n🕵️ Cek dulu karet pintu kulkas, filter AC, sama pompa airmu. Tebakanmu yang mana? Tulis di komentar.\nPart 2: gimana nangkepnya.",
+  "video": "konten/016.mp4",
+  "seri": "Listrik",
+  "part": 1,
+  "bangunan": "listrik"
+ },
+ {
+  "no": 15,
+  "judul": "TV mati",
+  "jenis": "gambar",
+  "waktu": "2026-12-27T15:00:00+08:00",
+  "sampul": "konten/015.webp",
+  "teks": "Dimatiin pakai remot belum tentu berhenti makan listrik.\nTV, dekoder, dan banyak alat lain tetap nyedot sedikit selama masih nyolok.\nSatu alat kecil, tapi kalau banyak dan nyala 24 jam, lama-lama kerasa. Di rumahmu ada berapa yang nyolok terus? 🔌\n(Foto cuma ilustrasi.)"
+ },
+ {
+  "no": 14,
+  "judul": "Keran netes",
+  "jenis": "gambar",
+  "waktu": "2026-12-27T13:30:00+08:00",
+  "sampul": "konten/014.webp",
+  "teks": "Satu tetes tiap detik kelihatannya sepele. Setahun jadinya lebih dari 11 ribu liter.\nKebocoran kecil jadi mahal karena telat ketahuan, dan itu bisa dibikinin alarmnya. Ada keran netes di rumahmu? 💧"
+ },
+ {
+  "no": 13,
+  "judul": "Arti kata robot",
+  "jenis": "gambar",
+  "waktu": "2026-12-27T12:00:00+08:00",
+  "sampul": "konten/013.webp",
+  "teks": "Kata \"robot\" asalnya dari bahasa Ceko, robota, artinya kerja paksa. Muncul di naskah drama R.U.R. karya Karel Čapek.\nYang ngusulin katanya malah kakaknya, Josef. Kalau punya satu robot di rumah, kamu suruh ngapain?"
+ },
+ {
+  "no": 12,
+  "judul": "Mesin Part 3",
+  "jenis": "video",
+  "waktu": "2026-12-26T09:12:00+08:00",
+  "sampul": "konten/012.webp",
+  "teks": "Udah pasang sensor getaran, mesin tetap jebol? Cek tiga hal:\nsensornya nempel di penutup longgar, batasnya nyontek mesin lain, atau dicek cuma sebulan sekali.\nPunya mesin yang pengin dijagain? Ceritain lewat DM ya.",
+  "video": "konten/012.mp4",
+  "seri": "Mesin",
+  "part": 3
+ },
+ {
+  "no": 11,
+  "judul": "Mesin Part 2",
+  "jenis": "video",
+  "waktu": "2026-12-26T09:11:00+08:00",
+  "sampul": "konten/011.webp",
+  "teks": "Penumpang berdiri di bus: jalan mulus badannya tenang, jalan rusak badannya goyang. Itu gampangnya cara kerja sensor getaran.\nSimpan dulu 🔖\nTapi alat ini juga bisa gagal. Tebak kenapa? Jawabannya di Part 3.",
+  "video": "konten/011.mp4",
+  "seri": "Mesin",
+  "part": 2
+ },
+ {
+  "no": 10,
+  "judul": "Mesin Part 1",
+  "jenis": "video",
+  "waktu": "2026-12-26T09:10:00+08:00",
+  "sampul": "konten/010.webp",
+  "teks": "Mesin jarang mati tanpa tanda. Baut kendor, bearing aus, getaran berubah pelan-pelan.\nMasalahnya, tangan kita sering nggak kerasa 🔧 Tag temanmu yang tiap hari ngurus mesin.\nPart 2: gimana mesinnya bisa ngaku sebelum mati.",
+  "video": "konten/010.mp4",
+  "seri": "Mesin",
+  "part": 1
+ },
+ {
+  "no": 9,
+  "judul": "Tenaga kuda",
+  "jenis": "gambar",
+  "waktu": "2026-12-26T09:09:00+08:00",
+  "sampul": "konten/009.webp",
+  "teks": "James Watt mau jual mesin uap ke orang yang masih pakai kuda.\nJadi dia hitung satu mesinnya setara berapa kuda, dan istilahnya kepakai sampai sekarang. Motor kamu berapa tenaga kuda? 🐎"
+ },
+ {
+  "no": 8,
+  "judul": "Tandon gelap",
+  "jenis": "gambar",
+  "waktu": "2026-12-26T09:08:00+08:00",
+  "sampul": "konten/008.webp",
+  "teks": "Tandon kebanyakan warnanya gelap, dan itu ada gunanya.\nLumut dan alga butuh cahaya, jadi makin gelap dalamnya, makin susah tumbuh.\nKalau tandonmu warnanya terang dan airnya cepat hijau, coba cek apakah kena matahari terus. Tandonmu warna apa? 👇"
+ },
+ {
+  "no": 7,
+  "judul": "Punya masalah",
+  "jenis": "gambar",
+  "waktu": "2026-12-26T09:07:00+08:00",
+  "sampul": "konten/007.webp",
+  "teks": "Punya masalah yang itu-itu terus? Jangan dibiasain. Kami bikin alat IoT, otomasi, dan robotik sesuai kebutuhanmu.\nFollow dulu, siapa tahu masalahmu kita bahas berikutnya."
+ },
+ {
+  "no": 6,
+  "judul": "Tandon Luber Part 3",
+  "jenis": "video",
+  "waktu": "2026-12-26T09:06:00+08:00",
+  "sampul": "konten/006.webp",
+  "teks": "Tiga hal yang sering bikin alat tandon rakitan gagal: embun, air goyang, dan terlalu ngandelin internet.\nPernah ngalamin yang mana? Kalau mau yang tinggal pakai, ceritain lewat DM ya.",
+  "video": "konten/006.mp4",
+  "seri": "Tandon Luber",
+  "part": 3,
+  "bangunan": "tandon"
+ },
+ {
+  "no": 5,
+  "judul": "Tandon Luber Part 2",
+  "jenis": "video",
+  "waktu": "2026-12-26T09:05:00+08:00",
+  "sampul": "konten/005.webp",
+  "teks": "Ternyata cara kerjanya mirip kelelawar: kirim suara, tunggu pantulannya. Makin cepat balik, makin tinggi airnya.\nSimpan dulu biar nggak lupa 🔖\nTapi banyak yang gagal waktu bikin sendiri. Menurutmu kenapa? Jawabannya di Part 3.",
+  "video": "konten/005.mp4",
+  "seri": "Tandon Luber",
+  "part": 2,
+  "bangunan": "tandon"
+ },
+ {
+  "no": 4,
+  "judul": "Tandon Luber Part 1",
+  "jenis": "video",
+  "waktu": "2026-12-26T09:04:00+08:00",
+  "sampul": "konten/004.webp",
+  "teks": "Suara air jam 2 pagi, padahal nggak hujan. Siapa yang tandonnya sering luber kayak gini?\nKirim ke orang rumah yang suka lupa matiin pompa 😅\nPart 2: cara pompa bisa berhenti sendiri.",
+  "video": "konten/004.mp4",
+  "seri": "Tandon Luber",
+  "part": 1,
+  "bangunan": "tandon"
+ },
+ {
+  "no": 3,
+  "judul": "Kenalan",
+  "jenis": "gambar",
+  "waktu": "2026-12-26T09:03:00+08:00",
+  "sampul": "konten/003.webp",
+  "teks": "Halo! Kami Bikin Alat, tukang ngoprek yang seneng beresin masalah orang. Dari yang sepele sampai yang bikin pusing.\nMasalahmu apa hari ini? 👇"
+ },
+ {
+  "no": 2,
+  "judul": "Bisa bikin apa",
+  "jenis": "gambar",
+  "waktu": "2026-12-26T09:02:00+08:00",
+  "sampul": "konten/002.webp",
+  "teks": "Rumah, usaha, kebun, semuanya punya masalah yang bisa diberesin pakai alat.\nKalau punyamu nggak ada di daftar, justru itu yang seru. Ceritain di DM, kita pikirin bareng."
+ },
+ {
+  "no": 1,
+  "judul": "Cara pesan",
+  "jenis": "gambar",
+  "waktu": "2026-12-26T09:01:00+08:00",
+  "sampul": "konten/001.webp",
+  "teks": "Pesan alat di sini gampang. Ceritain masalahmu lewat DM, kita cek, terus kamu dapat solusi dan harganya.\nKalau cocok, baru dirakit, dites, dan dipasang. Mulai dari cerita dulu aja 👇"
+ }
+]

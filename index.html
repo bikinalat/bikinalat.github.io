@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bikin Alat</title>
+<meta name="claude:search" content="Website Bikin Alat, jasa pembuatan alat IoT, otomasi, dan robotik. Tampilannya kampung 3D malam hari yang bisa dipencet: tiap bangunan nunjukin satu masalah sehari-hari, lalu alatnya dipasang dan masalahnya beres. Ada cara pesan, konten Instagram terbaru yang ikut jadwal tayang, dan form buat cerita masalah.">
+<meta name="description" content="Punya masalah? Kita bikinin alatnya. Bikin Alat merakit alat IoT, otomasi, dan robotik sesuai kebutuhanmu.">
+<link rel="canonical" href="https://bikinalat.github.io/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://bikinalat.github.io/">
+<meta property="og:title" content="Bikin Alat"><meta property="og:description" content="Punya masalah? Kita bikinin alatnya.">
+<meta property="og:image" content="https://bikinalat.github.io/img/bagikan.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#02103a">
+<link rel="icon" href="img/ikon.png">
+<link rel="preload" href="huruf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="gaya.css">
+</head>
+<body data-lihat="kampung">
+<nav>
+  <a class="logo" href="#kampung" aria-label="Bikin Alat, ke halaman depan"><svg viewBox="336 112 408 590" aria-hidden="true"><path d="M371.1 195L371.1 577.5L540 675L708.9 577.5L708.9 382.5L540 285L371.1 382.5" fill="none" stroke="#FFD21F" stroke-width="54" stroke-miterlimit="8"/><circle cx="371.1" cy="180" r="48" fill="#00C7BF"/><path d="M436 502Q474 438 512 502M568 502Q606 438 644 502" fill="none" stroke="#fff" stroke-width="34" stroke-linecap="round"/></svg><span>bikin <b>alat</b></span></a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><i></i></button>
+  <div class="menu" id="menu"><a href="#cara-pesan">Cara pesan</a><a href="#konten">Konten</a><a class="tb" href="#cerita">Ceritain masalahmu</a></div>
+</nav>
+
+<main id="kampung">
+  <div class="peta">
+    <picture><source media="(max-aspect-ratio:62/100)" srcset="img/kampung-hp.webp"><source media="(min-aspect-ratio:9/5)" srcset="img/kampung-lebar.webp"><img src="img/kampung.webp" alt="Kampung kecil malam hari: tandon yang luber, warung, rumah, kebun, tambak, dan bengkel Bikin Alat" fetchpriority="high"></picture>
+    <a class="bengkel" href="#cara-pesan" data-ke="cara-pesan" aria-label="Bengkel Bikin Alat, lihat cara pesan"></a>
+    <a class="tanda t-tandon" href="#tandon" data-ke="tandon" style="--ax:28.61%;--ay:54.89%;--bx:37.82%;--by:54.33%;--cx:14.10%;--cy:51.30%;--at:8.2;--bt:7.5;--ct:7"><span>Tandon luber</span></a><a class="tanda t-freezer" href="#freezer" data-ke="freezer" style="--ax:78.47%;--ay:45.56%;--bx:77.66%;--by:44.56%;--cx:97.69%;--cy:46.09%;--at:13;--bt:12;--ct:9"><span>Freezer mati</span></a><a class="tanda t-listrik luar-hp" href="#listrik" data-ke="listrik" style="--ax:88.54%;--ay:35.44%;--bx:85.74%;--by:34.00%;--cx:0;--cy:0;--at:7.8;--bt:7.5;--ct:0"><span>Listrik boros</span></a><a class="tanda t-kebun luar-hp" href="#kebun" data-ke="kebun" style="--ax:76.39%;--ay:84.56%;--bx:76.01%;--by:85.22%;--cx:0;--cy:0;--at:6.4;--bt:6.4;--ct:0"><span>Kebun lupa disiram</span></a><a class="tanda t-tambak luar-hp" href="#tambak" data-ke="tambak" style="--ax:92.71%;--ay:77.33%;--bx:89.04%;--by:77.67%;--cx:0;--cy:0;--at:10;--bt:9.5;--ct:0"><span>Udang mati subuh</span></a>
+  </div>
+  <div class="kata"><h1>Punya masalah? <em>Kita bikinin alatnya.</em></h1><p>Pencet yang mirip sama masalahmu.</p></div>
+  <button class="baru" type="button" hidden><img alt=""><span>Baru tayang<b></b></span></button>
+  <div class="bawah"><button class="baru" type="button" hidden><img alt=""><span>Baru tayang<b></b></span></button><div class="pilihan"><a href="#tandon">Tandon luber</a><a href="#freezer">Freezer mati</a><a href="#listrik">Listrik boros</a><a href="#kebun">Kebun lupa disiram</a><a href="#tambak">Udang mati subuh</a></div><a class="tb besar" href="#cerita">Ceritain masalahmu</a></div>
+</main>
+
+<section class="adegan" id="v-tandon" aria-label="Tandon luber" inert>
+  <div class="bingkai"><div class="gambar">
+    <img class="sebelum" data-src="img/tandon-sebelum.webp" alt="Tandon kuning di samping rumah, airnya luber sampai ke tanah">
+    <img class="sesudah" data-src="img/tandon-sesudah.webp" alt="Tandon yang sama sudah dipasangi sensor di tutup dan kotak kendali, airnya nggak luber lagi">
+    <div class="tunjuk" aria-hidden="true"><div class="titik kiri" style="left:47.6%;top:12.3%;--g:6.5;--s:0px"><i>1</i><div class="kotakteks"><b>Sensor</b>Ngukur jarak air dari tutup tandon pakai pantulan suara.</div></div><div class="titik turun" style="left:62.0%;top:77.0%;--g:5;--s:0px"><i>2</i><div class="kotakteks"><b>Kotak kendali</b>Matiin pompa pas hampir penuh, terus ngabarin <span class="u">HP-mu</span>.</div></div></div>
+  </div></div>
+  <div class="isi">
+    <a class="balik" href="#kampung">Balik ke kampung</a>
+    <div class="babak satu"><h2 tabindex="-1">Tandon luber tiap malam</h2><p>Pompanya dinyalain sore, lalu lupa. Airnya kebuang sampai pagi, listriknya ikut jalan.</p><button class="tb besar pasang" type="button">Pasang alatnya</button></div>
+    <div class="babak dua" aria-live="polite" inert><h2 tabindex="-1">Pompanya berhenti sendiri</h2><p>Alatnya mikir di tempat. Wifi putus pun, pompanya tetap tahu kapan harus berhenti.</p><ol><li><b>Sensor</b> Ngukur jarak air dari tutup tandon pakai pantulan suara.</li><li><b>Kotak kendali</b> Matiin pompa pas hampir penuh, terus ngabarin <span class="u">HP-mu</span>.</li></ol><a class="tb besar" href="#cerita" data-cerita="Tandonku luber terus. Aku mau alat yang bisa matiin pompanya sendiri.">Aku mau yang kayak gini</a><button class="tautan cerita-video" type="button" data-bangunan="tandon" hidden>Tonton ceritanya</button><button class="tautan copot" type="button">Lihat sebelum dipasang</button></div>
+    <a class="tautan lanjut" href="#freezer">Lihat yang lain: Freezer mati</a>
+  </div>
+</section>
+<section class="adegan" id="v-freezer" aria-label="Freezer mati" inert>
+  <div class="bingkai"><div class="gambar">
+    <img class="sebelum" data-src="img/freezer-sebelum.webp" alt="Freezer warung mati, es krimnya lumer ke lantai">
+    <img class="sesudah" data-src="img/freezer-sesudah.webp" alt="Freezer menyala lagi dengan sensor suhu dan kotak alarm di sampingnya">
+    <div class="tunjuk" aria-hidden="true"><div class="titik kiri" style="left:60.2%;top:50%;--g:5;--s:0px"><i>1</i><div class="kotakteks"><b>Sensor suhu</b>Dipasang jauh dari pintu, jadi nggak panik tiap freezer dibuka.</div></div><div class="titik naik" style="left:70.2%;top:38.5%;--g:11;--s:0px"><i>2</i><div class="kotakteks"><b>Kotak alarm</b>Punya baterai sendiri, jadi tetap bunyi waktu listrik mati.</div></div></div>
+  </div></div>
+  <div class="isi">
+    <a class="balik" href="#kampung">Balik ke kampung</a>
+    <div class="babak satu"><h2 tabindex="-1">Freezer mati, nggak ada yang tahu</h2><p>Warung tutup, listrik padam. Es krim keburu lumer, dan baru ketahuan pas buka lagi.</p><button class="tb besar pasang" type="button">Pasang alatnya</button></div>
+    <div class="babak dua" aria-live="polite" inert><h2 tabindex="-1">Freezernya lapor duluan</h2><p>Begitu suhunya mulai naik, alarmnya bunyi dan <span class="u">HP-mu</span> dapat kabar. Isinya belum sempat cair.</p><ol><li><b>Sensor suhu</b> Dipasang jauh dari pintu, jadi nggak panik tiap freezer dibuka.</li><li><b>Kotak alarm</b> Punya baterai sendiri, jadi tetap bunyi waktu listrik mati.</li></ol><a class="tb besar" href="#cerita" data-cerita="Freezerku pernah mati dan telat ketahuan. Aku mau alat yang langsung ngabarin.">Aku mau yang kayak gini</a><button class="tautan cerita-video" type="button" data-bangunan="freezer" hidden>Tonton ceritanya</button><button class="tautan copot" type="button">Lihat sebelum dipasang</button></div>
+    <a class="tautan lanjut" href="#listrik">Lihat yang lain: Listrik boros</a>
+  </div>
+</section>
+<section class="adegan" id="v-listrik" aria-label="Listrik boros" inert>
+  <div class="bingkai"><div class="gambar">
+    <img class="sebelum" data-src="img/listrik-sebelum.webp" alt="Meteran listrik dan sekring rumah dengan jalur kulkas, AC, dan pompa">
+    <img class="sesudah" data-src="img/listrik-sesudah.webp" alt="Tiap kabel dijepit sensor, kotak pemantau nunjukin AC yang paling boros">
+    <div class="tunjuk" aria-hidden="true"><div class="titik kiri" style="left:54.6%;top:67.3%;--g:4;--s:0px"><i>1</i><div class="kotakteks"><b>Sensor jepit</b>Dijepit di luar kabel, satu buat tiap jalur. Kabelnya nggak dipotong.</div></div><div class="titik naik" style="left:70.6%;top:27.5%;--g:3;--s:0px"><i>2</i><div class="kotakteks"><b>Kotak pemantau</b>Nunjukin jalur mana yang pemakaiannya nggak wajar.</div></div></div>
+  </div></div>
+  <div class="isi">
+    <a class="balik" href="#kampung">Balik ke kampung</a>
+    <div class="babak satu"><h2 tabindex="-1">Tagihan listrik naik sendiri</h2><p>Padahal nggak beli barang baru. Dari luar semuanya kelihatan normal, tahunya pas tagihan datang.</p><button class="tb besar pasang" type="button">Pasang alatnya</button></div>
+    <div class="babak dua" aria-live="polite" inert><h2 tabindex="-1">Ketahuan siapa yang boros</h2><p>Tiap jalur diukur sendiri, jadi kamu tahu malingnya, bukan cuma totalnya.</p><ol><li><b>Sensor jepit</b> Dijepit di luar kabel, satu buat tiap jalur. Kabelnya nggak dipotong.</li><li><b>Kotak pemantau</b> Nunjukin jalur mana yang pemakaiannya nggak wajar.</li></ol><a class="tb besar" href="#cerita" data-cerita="Listrik di tempatku boros dan aku nggak tahu dari mana. Aku mau alat pemantaunya.">Aku mau yang kayak gini</a><button class="tautan cerita-video" type="button" data-bangunan="listrik" hidden>Tonton ceritanya</button><button class="tautan copot" type="button">Lihat sebelum dipasang</button></div>
+    <a class="tautan lanjut" href="#kebun">Lihat yang lain: Kebun lupa disiram</a>
+  </div>
+</section>
+<section class="adegan" id="v-kebun" aria-label="Kebun lupa disiram" inert>
+  <div class="bingkai"><div class="gambar">
+    <img class="sebelum" data-src="img/kebun-sebelum.webp" alt="Kebun kecil dengan tanaman cokelat dan layu">
+    <img class="sesudah" data-src="img/kebun-sesudah.webp" alt="Kebun yang sama sudah hijau, disiram otomatis">
+    <div class="tunjuk" aria-hidden="true"><div class="titik naik" style="left:69.6%;top:49.5%;--g:14;--s:-20px"><i>1</i><div class="kotakteks"><b>Sensor tanah</b>Ngecek basah keringnya tanah di dekat akar.</div></div><div class="titik turun" style="left:82.5%;top:60.5%;--g:8;--s:0px"><i>2</i><div class="kotakteks"><b>Keran otomatis</b>Buka tutup air sendiri, ngikutin laporan sensornya.</div></div></div>
+  </div></div>
+  <div class="isi">
+    <a class="balik" href="#kampung">Balik ke kampung</a>
+    <div class="babak satu"><h2 tabindex="-1">Kebun lupa disiram</h2><p>Ditinggal dua hari, daunnya udah layu. Giliran ingat, malah disiram kebanyakan.</p><button class="tb besar pasang" type="button">Pasang alatnya</button></div>
+    <div class="babak dua" aria-live="polite" inert><h2 tabindex="-1">Nyiramnya pas tanahnya haus</h2><p>Tanahnya kering, baru disiram. Masih basah, libur dulu.</p><ol><li><b>Sensor tanah</b> Ngecek basah keringnya tanah di dekat akar.</li><li><b>Keran otomatis</b> Buka tutup air sendiri, ngikutin laporan sensornya.</li></ol><a class="tb besar" href="#cerita" data-cerita="Kebunku sering lupa disiram. Aku mau penyiram yang ngikutin kondisi tanahnya.">Aku mau yang kayak gini</a><button class="tautan cerita-video" type="button" data-bangunan="kebun" hidden>Tonton ceritanya</button><button class="tautan copot" type="button">Lihat sebelum dipasang</button></div>
+    <a class="tautan lanjut" href="#tambak">Lihat yang lain: Udang mati subuh</a>
+  </div>
+</section>
+<section class="adegan" id="v-tambak" aria-label="Udang mati subuh" inert>
+  <div class="bingkai"><div class="gambar">
+    <img class="sebelum" data-src="img/tambak-sebelum.webp" alt="Kolam tambak dengan kincir diam dan udang mengambang">
+    <img class="sesudah" data-src="img/tambak-sesudah.webp" alt="Kincir tambak berputar, sensor mengapung di air dan kotak kendali di tepi kolam">
+    <div class="tunjuk" aria-hidden="true"><div class="titik turun" style="left:59.3%;top:66%;--g:14;--s:0px"><i>1</i><div class="kotakteks"><b>Sensor oksigen</b>Ngukur di dekat dasar, soalnya udangnya hidup di situ.</div></div><div class="titik naik" style="left:81.6%;top:37%;--g:6;--s:-30px"><i>2</i><div class="kotakteks"><b>Kotak kendali</b>Nyalain kincir, terus mastiin kincirnya beneran muter.</div></div></div>
+  </div></div>
+  <div class="isi">
+    <a class="balik" href="#kampung">Balik ke kampung</a>
+    <div class="babak satu"><h2 tabindex="-1">Udang mati menjelang subuh</h2><p>Malam hari oksigen di kolam turun terus, paling tipis menjelang subuh. Pas semua orang lagi tidur.</p><button class="tb besar pasang" type="button">Pasang alatnya</button></div>
+    <div class="babak dua" aria-live="polite" inert><h2 tabindex="-1">Kincirnya nyala sebelum telat</h2><p>Oksigen mulai turun, kincir langsung jalan dan <span class="u">HP-mu</span> dikabarin.</p><ol><li><b>Sensor oksigen</b> Ngukur di dekat dasar, soalnya udangnya hidup di situ.</li><li><b>Kotak kendali</b> Nyalain kincir, terus mastiin kincirnya beneran muter.</li></ol><a class="tb besar" href="#cerita" data-cerita="Aku punya tambak dan pernah kehilangan udang gara-gara oksigen. Aku mau alat yang jagain.">Aku mau yang kayak gini</a><button class="tautan cerita-video" type="button" data-bangunan="tambak" hidden>Tonton ceritanya</button><button class="tautan copot" type="button">Lihat sebelum dipasang</button></div>
+    <a class="tautan lanjut" href="#tandon">Lihat yang lain: Tandon luber</a>
+  </div>
+</section>
+
+<section class="adegan" id="v-cara-pesan" aria-label="Cara pesan" inert>
+  <div class="bingkai"><div class="gambar"><img class="sebelum" data-src="img/bengkel.webp" alt="Maskot Bikin Alat melambai di depan bengkelnya"></div></div>
+  <div class="isi">
+    <a class="balik" href="#kampung">Balik ke kampung</a>
+    <h2 tabindex="-1">Pesannya gampang</h2>
+    <ol class="langkah"><li><b>Cerita dulu</b> Lewat DM, pakai bahasa sehari-hari aja. Konsultasinya gratis.</li><li><b>Kita cek</b> Terus kamu dapat solusi dan harganya.</li><li><b>Cocok, baru dirakit</b> Alatnya dites dulu sebelum sampai ke kamu.</li><li><b>Dipasang</b> Beres. Masalahmu tinggal jadi cerita.</li></ol>
+    <a class="tb besar" href="#cerita">Ceritain masalahmu</a>
+  </div>
+</section>
+
+<section class="adegan" id="v-cerita" aria-label="Ceritain masalahmu" inert>
+  <div class="bingkai"><div class="gambar"><img class="sebelum" data-src="img/bengkel.webp" alt=""></div></div>
+  <div class="isi">
+    <a class="balik" href="#kampung">Balik ke kampung</a>
+    <h2 tabindex="-1">Masalahmu apa?</h2>
+    <label for="teks">Tulis kayak lagi curhat. Nggak perlu istilah teknis.</label>
+    <textarea id="teks" rows="5" placeholder="Contoh: pompa air di rumahku sering lupa dimatiin..."></textarea>
+    <a class="tb besar kirim" href="https://ig.me/m/bikin.alat" target="_blank" rel="noopener">Kirim lewat DM Instagram</a>
+    <p class="kabar" role="status">Pas dipencet, ceritamu otomatis kesalin. Tinggal tempel di chat.</p>
+  </div>
+</section>
+
+<section class="layar" id="v-konten" aria-label="Konten" inert>
+  <div class="atas"><a class="balik" href="#kampung">Balik ke kampung</a><h2 tabindex="-1">Masalah orang, kita bongkar</h2><p>Tiap ada yang baru di <a href="https://www.instagram.com/bikin.alat" target="_blank" rel="noopener">Instagram</a> dan <a href="https://www.tiktok.com/@bikin.alat" target="_blank" rel="noopener">TikTok</a>, langsung nongol di sini juga.</p>
+    <div class="saring" role="group" aria-label="Pilih jenis konten"><button type="button" data-saring="" aria-pressed="true">Semua</button><button type="button" data-saring="video" aria-pressed="false">Video</button><button type="button" data-saring="gambar" aria-pressed="false">Gambar</button></div></div>
+  <div class="deret"></div>
+  <button type="button" class="tautan lagi" hidden>Lihat yang lebih lama</button>
+</section>
+<dialog id="putar" aria-label="Konten"><div class="papan"><div class="media"></div><div class="ket"><h3></h3><p></p><div class="bagian"></div><a class="tautan" href="https://www.instagram.com/bikin.alat" target="_blank" rel="noopener">Buka Instagram</a><button type="button" class="tb tutup">Tutup</button></div></div></dialog>
+<script src="jalan.js"></script>
+</body>
+</html>
