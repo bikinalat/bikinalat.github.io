@@ -1,5 +1,65 @@
 [
  {
+  "no": 36,
+  "judul": "Freezer Part 3",
+  "jenis": "video",
+  "waktu": "2026-12-30T20:00:00+08:00",
+  "sampul": "konten/036.webp",
+  "teks": "Udah pasang alarm, stok tetap rusak? Cek tiga hal ini:\ncolokannya bareng freezer, sensornya dekat pintu, atau alarmnya keseringan bunyi sampai dicuekin.\nPunya stok yang harus tetap dingin? Ceritain lewat DM ya.",
+  "video": "konten/036.mp4",
+  "seri": "Freezer",
+  "part": 3,
+  "bangunan": "freezer"
+ },
+ {
+  "no": 35,
+  "judul": "Freezer Part 2",
+  "jenis": "video",
+  "waktu": "2026-12-30T17:00:00+08:00",
+  "sampul": "konten/035.webp",
+  "teks": "Bayangin sensor itu jalan, listriknya mobil. Dingin, jalannya sempit. Hangat, jalannya lebar dan mobilnya rame.\nItu gampangnya cara kerja termistor. Simpan dulu, siapa tahu kepakai 🔖\nTapi alarmnya juga bisa gagal. Tebak kenapa? Jawabannya di Part 3.",
+  "video": "konten/035.mp4",
+  "seri": "Freezer",
+  "part": 2,
+  "bangunan": "freezer"
+ },
+ {
+  "no": 34,
+  "judul": "Freezer Part 1",
+  "jenis": "video",
+  "waktu": "2026-12-30T15:00:00+08:00",
+  "sampul": "konten/034.webp",
+  "teks": "Es krimnya beku, tapi bentuknya kok aneh? Bisa jadi sempat cair terus beku lagi.\nDibekuin ulang nggak bikin semua bakterinya hilang, jadi jangan cuma lihat bekunya 🧊\nPart 2: gimana freezer bisa lapor sendiri.",
+  "video": "konten/034.mp4",
+  "seri": "Freezer",
+  "part": 1,
+  "bangunan": "freezer"
+ },
+ {
+  "no": 33,
+  "judul": "Freezer penuh",
+  "jenis": "gambar",
+  "waktu": "2026-12-30T12:00:00+08:00",
+  "sampul": "konten/033.webp",
+  "teks": "Listrik mati? Jangan bolak-balik buka freezer. Kalau isinya penuh dan pintunya tetap tutup, dinginnya tahan sekitar 48 jam.\nKalau setengah penuh, sekitar 24 jam. Simpan dulu, siapa tahu nanti mati lampu 🔖"
+ },
+ {
+  "no": 32,
+  "judul": "Kotak kosong",
+  "jenis": "gambar",
+  "waktu": "2026-12-30T10:00:00+08:00",
+  "sampul": "konten/032.webp",
+  "teks": "Kotaknya masih kosong. Kalau boleh diisi satu alat yang beresin masalahmu, kamu mau apa?\nTulis di komentar, yang paling menarik kita bahas di video."
+ },
+ {
+  "no": 31,
+  "judul": "Lihat pakai suara",
+  "jenis": "gambar",
+  "waktu": "2026-12-30T08:00:00+08:00",
+  "sampul": "konten/031.webp",
+  "teks": "Kelelawar pemakan nektar ini ngeluarin suara, terus dengerin pantulannya buat tahu jarak. Sensor parkir mobil juga gitu.\nAlam udah nemu duluan, kita tinggal nyontek."
+ },
+ {
   "no": 30,
   "judul": "Solar Part 3",
   "jenis": "video",
