@@ -1,5 +1,56 @@
 [
  {
+  "no": 42,
+  "judul": "Jemuran lawan Hujan",
+  "jenis": "video",
+  "waktu": "2026-12-31T20:00:00+08:00",
+  "sampul": "konten/042.webp",
+  "teks": "Skor akhir 1-0. Yang pernah lari ambil jemuran sambil kepeleset sandal, absen dulu di komentar 🌧️ Kamu tim manual atau tim otomatis?",
+  "video": "konten/042.mp4"
+ },
+ {
+  "no": 41,
+  "judul": "Curhat CCTV",
+  "jenis": "video",
+  "waktu": "2026-12-31T17:00:00+08:00",
+  "sampul": "konten/041.webp",
+  "teks": "CCTV-mu selama ini cuma nonton maling, atau udah bisa ngabarin kamu? 📹\nKirim ke temanmu yang ngecek CCTV cuma pas udah kejadian. Mau yang bisa bunyi duluan, ceritain tempatmu lewat DM ya.",
+  "video": "konten/041.mp4"
+ },
+ {
+  "no": 40,
+  "judul": "Kok Bisa Palang Parkir",
+  "jenis": "video",
+  "waktu": "2026-12-31T15:00:00+08:00",
+  "sampul": "konten/040.webp",
+  "teks": "Sering lompat-lompat di depan palang parkir tapi dicuekin? Wajar, yang dia cari itu logam, bukan kamu 😄\nRahasianya ada di bawah aspal. Alat apa lagi yang bikin kamu penasaran? Tulis di komentar, nanti kita bahas.",
+  "video": "konten/040.mp4"
+ },
+ {
+  "no": 39,
+  "judul": "Ide QR code dari papan Go",
+  "jenis": "gambar",
+  "waktu": "2026-12-31T12:00:00+08:00",
+  "sampul": "konten/039.webp",
+  "teks": "Masahiro Hara dari Denso di Jepang lagi main Go pas jam istirahat. Lihat batu hitam putih berjejer di papan, muncul idenya:\npola hitam putih bisa nyimpen banyak informasi. Tahun 1994, jadilah QR code yang tiap hari kamu scan.\nIde bagus kadang datangnya pas lagi santai."
+ },
+ {
+  "no": 38,
+  "judul": "Bluetooth itu nama raja",
+  "jenis": "gambar",
+  "waktu": "2026-12-31T10:00:00+08:00",
+  "sampul": "konten/038.webp",
+  "teks": "Harald Gormsson, raja Denmark abad ke-10, dijuluki \"Bluetooth\" alias gigi biru.\nTahun 1996 namanya dipinjam buat nama sementara teknologi nirkabel yang mau nyatuin banyak perangkat.\nEh, keterusan sampai sekarang. Logonya juga gabungan dua huruf kuno dari inisial namanya.\nTag temanmu yang Bluetooth-nya susah nyambung 😅"
+ },
+ {
+  "no": 37,
+  "judul": "Elpiji aslinya nggak bau",
+  "jenis": "gambar",
+  "waktu": "2026-12-31T08:00:00+08:00",
+  "sampul": "konten/037.webp",
+  "teks": "Gas elpiji aslinya nggak berbau. Bau menyengatnya sengaja ditambahin sebelum dijual, biar kalau bocor kamu cepat sadar.\nKalau suatu hari kecium: jangan nyalain api atau saklar listrik, buka pintu dan jendela, lepas regulatornya, terus bawa tabungnya ke tempat terbuka.\nSimpan dulu, semoga nggak pernah kepakai 🔖"
+ },
+ {
   "no": 36,
   "judul": "Freezer Part 3",
   "jenis": "video",
