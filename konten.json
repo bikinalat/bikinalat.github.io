@@ -119,7 +119,8 @@
   "teks": "Udah pasang sensor, solar tetap hilang? Cek tiga hal:\nangkanya loncat waktu alat miring, nggak tahu mesinnya nyala atau mati, atau datanya hilang waktu nggak ada sinyal.\nPunya alat berat atau genset yang pengin dipantau? Ceritain lewat DM ya.",
   "video": "konten/030.mp4",
   "seri": "Solar",
-  "part": 3
+  "part": 3,
+  "bangunan": "solar"
  },
  {
   "no": 29,
@@ -130,7 +131,8 @@
   "teks": "Dua tabung logam, celahnya jadi gudang listrik. Kerendam solar, muatnya banyak. Kosong, muatnya sedikit.\nItu gampangnya cara kerja sensor kapasitif. Simpan dulu 🔖\nTapi alat ini juga bisa gagal. Tebak kenapa? Jawabannya di Part 3.",
   "video": "konten/029.mp4",
   "seri": "Solar",
-  "part": 2
+  "part": 2,
+  "bangunan": "solar"
  },
  {
   "no": 28,
@@ -141,7 +143,8 @@
   "teks": "Kerjanya sama, solarnya kok habis lebih cepat? Bisa mesin nyala tapi nganggur, tangki rembes, atau ada yang nyedot.\nKalau catatannya cuma kertas, susah tahu yang mana 🚜 Tag temanmu yang ngurus alat berat.\nPart 2: gimana tangkinya bisa lapor sendiri.",
   "video": "konten/028.mp4",
   "seri": "Solar",
-  "part": 1
+  "part": 1,
+  "bangunan": "solar"
  },
  {
   "no": 27,

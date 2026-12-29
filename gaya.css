@@ -27,7 +27,7 @@ h1{font-size:clamp(34px,3.9vw,72px)}.kata p{margin-top:14px;font-size:clamp(17px
 .tanda span:before{content:"";position:absolute;inset:-14px -10px}
 .t-tandon span,.tanda:hover span,.tanda:focus-visible span{background:var(--kuning);color:var(--navy)}.t-tandon,.t-tandon:after,.tanda:hover,.tanda:hover:after,.tanda:focus-visible:after{background:var(--kuning)}.tanda:focus-visible{outline:none}.tanda:focus-visible span{outline:3px solid #fff;outline-offset:3px}
 .peta:has(.tanda:not(.t-tandon):hover) .t-tandon{background:#ffffffc4}.peta:has(.tanda:not(.t-tandon):hover) .t-tandon:after{background:#fff}.peta:has(.tanda:not(.t-tandon):hover) .t-tandon span{background:var(--navy);color:#fff}
-.t-tambak span{transform:translateX(-62%)}
+.t-tambak span{transform:translateX(-62%)}.t-tandon span{transform:translateX(-86%)}.t-solar span{transform:translateX(-30%)}
 .bengkel{position:absolute;left:55%;top:46%;width:12%;height:27%;border-radius:10px}
 .bawah{display:none}
 @media(min-aspect-ratio:9/5){.peta{--r:2.0889}.tanda{--x:var(--bx);--y:var(--by);height:calc(var(--bt)*1%)}.bengkel{left:58%;top:45%;width:10.5%}h1{font-size:clamp(34px,min(3.7vw,7.4vh),76px)}}

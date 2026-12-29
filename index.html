@@ -24,13 +24,13 @@
 
 <main id="kampung">
   <div class="peta">
-    <picture><source media="(max-aspect-ratio:62/100)" srcset="img/kampung-hp.webp"><source media="(min-aspect-ratio:9/5)" srcset="img/kampung-lebar.webp"><img src="img/kampung.webp" alt="Kampung kecil malam hari: tandon yang luber, warung, rumah, kebun, tambak, dan bengkel Bikin Alat" fetchpriority="high"></picture>
+    <picture><source media="(max-aspect-ratio:62/100)" srcset="img/kampung-hp.webp"><source media="(min-aspect-ratio:9/5)" srcset="img/kampung-lebar.webp"><img src="img/kampung.webp" alt="Kampung kecil malam hari: tandon yang luber, ekskavator, warung, rumah, kebun, tambak, dan bengkel Bikin Alat" fetchpriority="high"></picture>
     <a class="bengkel" href="#cara-pesan" data-ke="cara-pesan" aria-label="Bengkel Bikin Alat, lihat cara pesan"></a>
-    <a class="tanda t-tandon" href="#tandon" data-ke="tandon" style="--ax:28.61%;--ay:54.89%;--bx:37.82%;--by:54.33%;--cx:14.10%;--cy:51.30%;--at:8.2;--bt:7.5;--ct:7"><span>Tandon luber</span></a><a class="tanda t-freezer" href="#freezer" data-ke="freezer" style="--ax:78.47%;--ay:45.56%;--bx:77.66%;--by:44.56%;--cx:97.69%;--cy:46.09%;--at:13;--bt:12;--ct:9"><span>Freezer mati</span></a><a class="tanda t-listrik luar-hp" href="#listrik" data-ke="listrik" style="--ax:88.54%;--ay:35.44%;--bx:85.74%;--by:34.00%;--cx:0;--cy:0;--at:7.8;--bt:7.5;--ct:0"><span>Listrik boros</span></a><a class="tanda t-kebun luar-hp" href="#kebun" data-ke="kebun" style="--ax:76.39%;--ay:84.56%;--bx:76.01%;--by:85.22%;--cx:0;--cy:0;--at:6.4;--bt:6.4;--ct:0"><span>Kebun lupa disiram</span></a><a class="tanda t-tambak luar-hp" href="#tambak" data-ke="tambak" style="--ax:92.71%;--ay:77.33%;--bx:89.04%;--by:77.67%;--cx:0;--cy:0;--at:10;--bt:9.5;--ct:0"><span>Udang mati subuh</span></a>
+    <a class="tanda t-tandon" href="#tandon" data-ke="tandon" style="--ax:28.61%;--ay:54.89%;--bx:37.82%;--by:54.33%;--cx:14.10%;--cy:51.30%;--at:2.6;--bt:2.6;--ct:7"><span>Tandon luber</span></a><a class="tanda t-solar" href="#solar" data-ke="solar" style="--ax:38.26%;--ay:35.78%;--bx:47.23%;--by:32.78%;--cx:24.36%;--cy:39.69%;--at:4.5;--bt:4.5;--ct:3.5"><span>Solar cepat habis</span></a><a class="tanda t-freezer" href="#freezer" data-ke="freezer" style="--ax:78.47%;--ay:45.56%;--bx:77.66%;--by:44.56%;--cx:97.69%;--cy:46.09%;--at:13;--bt:12;--ct:9"><span>Freezer mati</span></a><a class="tanda t-listrik luar-hp" href="#listrik" data-ke="listrik" style="--ax:88.54%;--ay:35.44%;--bx:85.74%;--by:34.00%;--cx:0;--cy:0;--at:7.8;--bt:7.5;--ct:0"><span>Listrik boros</span></a><a class="tanda t-kebun luar-hp" href="#kebun" data-ke="kebun" style="--ax:76.39%;--ay:84.56%;--bx:76.01%;--by:85.22%;--cx:0;--cy:0;--at:6.4;--bt:6.4;--ct:0"><span>Kebun lupa disiram</span></a><a class="tanda t-tambak luar-hp" href="#tambak" data-ke="tambak" style="--ax:92.71%;--ay:77.33%;--bx:89.04%;--by:77.67%;--cx:0;--cy:0;--at:10;--bt:9.5;--ct:0"><span>Udang mati subuh</span></a>
   </div>
   <div class="kata"><h1>Punya masalah? <em>Kita bikinin alatnya.</em></h1><p>Pencet yang mirip sama masalahmu.</p></div>
   <button class="baru" type="button" hidden><img alt=""><span>Baru tayang<b></b></span></button>
-  <div class="bawah"><button class="baru" type="button" hidden><img alt=""><span>Baru tayang<b></b></span></button><div class="pilihan"><a href="#tandon">Tandon luber</a><a href="#freezer">Freezer mati</a><a href="#listrik">Listrik boros</a><a href="#kebun">Kebun lupa disiram</a><a href="#tambak">Udang mati subuh</a></div><a class="tb besar" href="#cerita">Ceritain masalahmu</a></div>
+  <div class="bawah"><button class="baru" type="button" hidden><img alt=""><span>Baru tayang<b></b></span></button><div class="pilihan"><a href="#tandon">Tandon luber</a><a href="#solar">Solar cepat habis</a><a href="#freezer">Freezer mati</a><a href="#listrik">Listrik boros</a><a href="#kebun">Kebun lupa disiram</a><a href="#tambak">Udang mati subuh</a></div><a class="tb besar" href="#cerita">Ceritain masalahmu</a></div>
 </main>
 
 <section class="adegan" id="v-tandon" aria-label="Tandon luber" inert>
@@ -43,6 +43,19 @@
     <a class="balik" href="#kampung">Balik ke kampung</a>
     <div class="babak satu"><h2 tabindex="-1">Tandon luber tiap malam</h2><p>Pompanya dinyalain sore, lalu lupa. Airnya kebuang sampai pagi, listriknya ikut jalan.</p><button class="tb besar pasang" type="button">Pasang alatnya</button></div>
     <div class="babak dua" aria-live="polite" inert><h2 tabindex="-1">Pompanya berhenti sendiri</h2><p>Alatnya mikir di tempat. Wifi putus pun, pompanya tetap tahu kapan harus berhenti.</p><ol><li><b>Sensor</b> Ngukur jarak air dari tutup tandon pakai pantulan suara.</li><li><b>Kotak kendali</b> Matiin pompa pas hampir penuh, terus ngabarin <span class="u">HP-mu</span>.</li></ol><a class="tb besar" href="#cerita" data-cerita="Tandonku luber terus. Aku mau alat yang bisa matiin pompanya sendiri.">Aku mau yang kayak gini</a><button class="tautan cerita-video" type="button" data-bangunan="tandon" hidden>Tonton ceritanya</button><button class="tautan copot" type="button">Lihat sebelum dipasang</button></div>
+    <a class="tautan lanjut" href="#solar">Lihat yang lain: Solar cepat habis</a>
+  </div>
+</section>
+<section class="adegan" id="v-solar" aria-label="Solar cepat habis" inert>
+  <div class="bingkai"><div class="gambar">
+    <img class="sebelum" data-src="img/solar-sebelum.webp" alt="Ekskavator malam hari, solarnya disedot pakai selang ke jeriken">
+    <img class="sesudah" data-src="img/solar-sesudah.webp" alt="Ekskavator yang sama sudah dipasangi sensor di tangki dan kotak pencatat, solarnya penuh lagi">
+    <div class="tunjuk" aria-hidden="true"><div class="titik naik" style="left:62.5%;top:40%;--g:8;--s:0px"><i>1</i><div class="kotakteks"><b>Sensor solar</b>Batang di dalam tangki, ngukur tinggi solarnya.</div></div><div class="titik turun" style="left:51.6%;top:66.5%;--g:14;--s:0px"><i>2</i><div class="kotakteks"><b>Kotak pencatat</b>Tahu mesinnya nyala atau mati. Nggak ada sinyal pun tetap nyatat.</div></div></div>
+  </div></div>
+  <div class="isi">
+    <a class="balik" href="#kampung">Balik ke kampung</a>
+    <div class="babak satu"><h2 tabindex="-1">Solarnya cepat banget habis</h2><p>Kerjanya sama, solarnya habis duluan. Mesin nganggur, tangki rembes, atau ada yang nyedot? Dari catatan kertas susah tahunya.</p><button class="tb besar pasang" type="button">Pasang alatnya</button></div>
+    <div class="babak dua" aria-live="polite" inert><h2 tabindex="-1">Tangkinya lapor sendiri</h2><p>Turun pelan pas kerja itu wajar. Kalau turun mendadak pas mesin mati, <span class="u">HP-mu</span> langsung dapat kabar.</p><ol><li><b>Sensor solar</b> Batang di dalam tangki, ngukur tinggi solarnya.</li><li><b>Kotak pencatat</b> Tahu mesinnya nyala atau mati. Nggak ada sinyal pun tetap nyatat.</li></ol><a class="tb besar" href="#cerita" data-cerita="Solar alat beratku cepat habis dan aku nggak tahu kenapa. Aku mau alat yang mantau tangkinya.">Aku mau yang kayak gini</a><button class="tautan cerita-video" type="button" data-bangunan="solar" hidden>Tonton ceritanya</button><button class="tautan copot" type="button">Lihat sebelum dipasang</button></div>
     <a class="tautan lanjut" href="#freezer">Lihat yang lain: Freezer mati</a>
   </div>
 </section>
