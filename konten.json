@@ -1,5 +1,57 @@
 [
  {
+  "no": 48,
+  "judul": "Ngitung Seribu Kardus",
+  "jenis": "video",
+  "waktu": "2027-01-01T20:00:00+08:00",
+  "sampul": "konten/048.webp",
+  "teks": "312... atau 213 ya? Tag temanmu di gudang yang kalau lagi ngitung nggak boleh diajak ngobrol 📦\nKamu tim manual atau tim otomatis?",
+  "video": "konten/048.mp4"
+ },
+ {
+  "no": 47,
+  "judul": "Curhat Tanaman",
+  "jenis": "video",
+  "waktu": "2027-01-01T17:00:00+08:00",
+  "sampul": "konten/047.webp",
+  "teks": "Daun layu belum tentu haus. Bisa jadi akarnya malah kebanyakan air 🪴 Coba colok jarimu ke tanahnya dulu sebelum nyiram.\nSimpan, terus kirim ke yang hobinya nyiram tiap sore.",
+  "video": "konten/047.mp4",
+  "bangunan": "kebun"
+ },
+ {
+  "no": 46,
+  "judul": "Kok Bisa Lampu Jalan",
+  "jenis": "video",
+  "waktu": "2027-01-01T15:00:00+08:00",
+  "sampul": "konten/046.webp",
+  "teks": "Lampu jalan nyala siang bolong? Belum tentu rusak, bisa jadi dia cuma ketipu 🌥️\nCoba nanti magrib perhatiin lampu depan rumahmu, terus tulis di komentar alat apa lagi yang mau kamu tahu rahasianya.",
+  "video": "konten/046.mp4"
+ },
+ {
+  "no": 45,
+  "judul": "Remot mati? Cek pakai HP",
+  "jenis": "gambar",
+  "waktu": "2027-01-01T12:00:00+08:00",
+  "sampul": "konten/045.webp",
+  "teks": "Remot TV ngomong pakai cahaya inframerah yang nggak kelihatan mata, tapi kamera HP sering bisa lihat.\nBuka kamera, arahin ujung remotnya, terus pencet tombol apa aja. Ada cahaya ungu atau putih? Lampunya masih hidup.\nNggak kelihatan? Coba kamera depan dulu, soalnya sebagian kamera belakang nyaring inframerah.\nMasih nggak ada juga, ganti baterainya.\nCoba sekarang, terus tulis hasilnya di komentar 👇"
+ },
+ {
+  "no": 44,
+  "judul": "Bug yang ini ngengat beneran",
+  "jenis": "gambar",
+  "waktu": "2027-01-01T10:00:00+08:00",
+  "sampul": "konten/044.webp",
+  "teks": "Tahun 1947, komputer raksasa Mark II di Harvard bermasalah. Pas dicek, ada ngengat nyangkut di dalamnya.\nNgengatnya ditempel di buku catatan, ditulisin \"first actual case of bug being found\".\nIstilah \"bug\" sendiri udah dipakai insinyur jauh sebelum itu, makanya mereka nganggep ini lucu.\n(Gambar ngengatnya cuma ilustrasi.)"
+ },
+ {
+  "no": 43,
+  "judul": "Kamu bilang, kami nangkep",
+  "jenis": "gambar",
+  "waktu": "2027-01-01T08:00:00+08:00",
+  "sampul": "konten/043.webp",
+  "teks": "Nggak perlu tahu istilah teknisnya. Cerita aja pakai bahasamu sendiri, kayak curhat ke teman.\nUrusan nerjemahin jadi alat, itu bagian kami.\nApa yang paling bikin kamu capek akhir-akhir ini? Ceritain lewat DM ya."
+ },
+ {
   "no": 42,
   "judul": "Jemuran lawan Hujan",
   "jenis": "video",
